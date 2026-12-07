@@ -1,9 +1,9 @@
 # MCPP Python Assignment
 
 **Course:** Modern Computing and Python Programming (26ESCC106)  
-**Name:** Enter your name here  
-**USN:** Enter your USN here  
-**Section:** Enter your section here  
+**Name:** Sushanth V Kulal
+**USN:** MT26CS111  
+**Section:** F
 
 ## Programs
 
