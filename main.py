@@ -1,4 +1,4 @@
-# Q3: Main Program
+# Q3: Main Program:
 # Import the mymath module and call its functions based on the user's choice.
 
 import mymath
