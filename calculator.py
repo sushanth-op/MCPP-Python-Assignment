@@ -1,4 +1,4 @@
-# Q1: Simple Calculator
+# Q1: Simple Calculator:
 # This program performs basic arithmetic operations using functions.
 
 def add(a, b):
