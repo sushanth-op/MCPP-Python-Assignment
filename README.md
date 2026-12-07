@@ -2,7 +2,6 @@
 
 **Course:** Modern Computing and Python Programming (26ESCC106)  
 **Name:** Sushanth V Kulal
-
 **USN:** MT26CS111  
 **Section:** F
 
